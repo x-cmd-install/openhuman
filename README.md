@@ -33,27 +33,27 @@ Total: **1,244,217** lines of code across **6726** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.64.15` (2026-10-09)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-01
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 42,957 · **Forks**: 4,231 · **Open issues**: 2,999 · **Contributors**: 188
+- **Stars**: 42,973 · **Forks**: 4,233 · **Open issues**: 2,999 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 4940 · **Open PRs**: 37 · **Closed issues**: 2727 · **Open issues**: 272 · **Commits**: 60325
+- **Releases**: 63 · **Merged PRs**: 4941 · **Open PRs**: 40 · **Closed issues**: 2727 · **Open issues**: 272 · **Commits**: 60327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 157 | 20 | 10 | 62 | 2890 |
-| last60d | 2026-10-01 | 2 | 1090 | 37 | 497 | 165 | 36757 |
-| 90d | 2026-09-01 | 7 | 1691 | 37 | 765 | 208 | 57103 |
-| last180d | 2026-06-03 | 24 | 3111 | 37 | 1624 | 264 | 70959 |
-| 360d | 2025-12-05 | 63 | 4939 | 37 | 2727 | 272 | 74849 |
-| last720d | 2024-12-10 | 63 | 4939 | 37 | 2727 | 272 | 60325 |
+| 30d | 2026-11-01 | 0 | 158 | 23 | 9 | 62 | 2892 |
+| last60d | 2026-10-02 | 2 | 1067 | 40 | 491 | 163 | 36759 |
+| 90d | 2026-09-02 | 7 | 1656 | 40 | 761 | 208 | 57105 |
+| last180d | 2026-06-04 | 23 | 3073 | 40 | 1600 | 264 | 70961 |
+| 360d | 2025-12-06 | 63 | 4940 | 40 | 2727 | 272 | 74851 |
+| last720d | 2024-12-11 | 63 | 4940 | 40 | 2727 | 272 | 60327 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for openhuman lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:17:42Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:12:16Z._
