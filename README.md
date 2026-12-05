@@ -38,22 +38,22 @@ Total: **1,244,217** lines of code across **6726** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,018 · **Forks**: 4,243 · **Open issues**: 2,998 · **Contributors**: 188
+- **Stars**: 43,030 · **Forks**: 4,243 · **Open issues**: 2,998 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 4941 · **Open PRs**: 53 · **Closed issues**: 2726 · **Open issues**: 272 · **Commits**: 60327
+- **Releases**: 63 · **Merged PRs**: 4941 · **Open PRs**: 75 · **Closed issues**: 2726 · **Open issues**: 272 · **Commits**: 60327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 139 | 36 | 9 | 59 | 2892 |
-| last60d | 2026-10-05 | 2 | 1021 | 53 | 469 | 158 | 36759 |
-| 90d | 2026-09-05 | 7 | 1633 | 53 | 741 | 207 | 57105 |
-| last180d | 2026-06-07 | 22 | 3006 | 53 | 1587 | 258 | 70961 |
-| 360d | 2025-12-09 | 63 | 4940 | 53 | 2726 | 272 | 74851 |
-| last720d | 2024-12-14 | 63 | 4940 | 53 | 2726 | 272 | 60327 |
+| 30d | 2026-11-05 | 0 | 124 | 58 | 9 | 59 | 2892 |
+| last60d | 2026-10-06 | 2 | 999 | 73 | 465 | 156 | 36759 |
+| 90d | 2026-09-06 | 7 | 1632 | 75 | 740 | 207 | 57105 |
+| last180d | 2026-06-08 | 22 | 2989 | 75 | 1569 | 257 | 70961 |
+| 360d | 2025-12-10 | 63 | 4940 | 75 | 2726 | 272 | 74851 |
+| last720d | 2024-12-15 | 63 | 4940 | 75 | 2726 | 272 | 60327 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for openhuman lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:48:17Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:22:25Z._
