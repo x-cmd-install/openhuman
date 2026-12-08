@@ -38,22 +38,22 @@ x install openhuman
 
 ## 流行度
 
-- **Star**: 43,041 · **Fork**: 4,242 · **开放 issue**: 2,998 · **贡献者**: 188
+- **Star**: 43,071 · **Fork**: 4,248 · **开放 issue**: 3,001 · **贡献者**: 188
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 4941 · **开放 PR**: 75 · **已关闭 issue**: 2726 · **开放 issue**: 272 · **提交数**: 60327
+- **发布数**: 63 · **已合并 PR**: 4941 · **开放 PR**: 86 · **已关闭 issue**: 2726 · **开放 issue**: 275 · **提交数**: 60327
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 98 | 58 | 9 | 59 | 885 |
-| last60d | 2026-10-07 | 2 | 946 | 73 | 460 | 155 | 22992 |
-| 90d | 2026-09-07 | 7 | 1615 | 75 | 735 | 207 | 52532 |
-| last180d | 2026-06-09 | 22 | 2964 | 75 | 1555 | 257 | 70844 |
-| 360d | 2025-12-11 | 63 | 4940 | 75 | 2726 | 272 | 74851 |
-| last720d | 2024-12-16 | 63 | 4940 | 75 | 2726 | 272 | 60327 |
+| 30d | 2026-11-08 | 0 | 90 | 68 | 5 | 60 | 885 |
+| last60d | 2026-10-09 | 1 | 829 | 83 | 456 | 150 | 22992 |
+| 90d | 2026-09-09 | 7 | 1570 | 86 | 682 | 204 | 52532 |
+| last180d | 2026-06-11 | 22 | 2933 | 86 | 1541 | 260 | 70844 |
+| 360d | 2025-12-13 | 63 | 4940 | 86 | 2726 | 275 | 74851 |
+| last720d | 2024-12-18 | 63 | 4940 | 86 | 2726 | 275 | 60327 |
 
 ## Release 资产
 
@@ -81,10 +81,6 @@ x install openhuman
 | [OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz](https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz) | 99.4 MiB | `native/darwin/x64` |
 | [OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz.sig](https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz.sig) | 444 B | `native/darwin/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/openhuman) 上共有 **2** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 openhuman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `openhuman` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -94,4 +90,4 @@ openhuman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:42:29Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:06:11Z._
