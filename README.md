@@ -14,15 +14,15 @@ x install openhuman
 
 ## Code insight
 
-Total: **1,260,627** lines of code across **6768** files in the top 5 languages.
+Total: **1,265,230** lines of code across **6793** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 788,742 | 33,742 | 70,234 | 4395 |
-| TypeScript | 200,413 | 28,514 | 17,377 | 947 |
+| Rust | 793,233 | 33,803 | 70,681 | 4420 |
+| TypeScript | 200,487 | 28,506 | 17,386 | 947 |
 | Tsx | 166,311 | 23,851 | 19,603 | 1057 |
 | JavaScript | 56,212 | 5,592 | 4,149 | 263 |
-| Json | 16,361 | 0 | 4 | 106 |
+| Json | 16,394 | 0 | 4 | 106 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,260,627** lines of code across **6768** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.64.15` (2026-10-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 43,132 · **Forks**: 4,255 · **Open issues**: 3,004 · **Contributors**: 188
+- **Stars**: 43,143 · **Forks**: 4,252 · **Open issues**: 3,004 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 4998 · **Open PRs**: 60 · **Closed issues**: 2726 · **Open issues**: 278 · **Commits**: 60384
+- **Releases**: 63 · **Merged PRs**: 5010 · **Open PRs**: 50 · **Closed issues**: 2727 · **Open issues**: 277 · **Commits**: 60396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 125 | 42 | 2 | 22 | 951 |
-| last60d | 2026-10-12 | 0 | 722 | 56 | 244 | 133 | 23058 |
-| 90d | 2026-09-12 | 7 | 1583 | 60 | 665 | 207 | 52598 |
-| last180d | 2026-06-14 | 20 | 2940 | 60 | 1533 | 262 | 70910 |
-| 360d | 2025-12-16 | 63 | 4997 | 60 | 2726 | 278 | 74917 |
-| last720d | 2024-12-21 | 63 | 4997 | 60 | 2726 | 278 | 60384 |
+| 30d | 2026-11-12 | 0 | 117 | 32 | 1 | 22 | 974 |
+| last60d | 2026-10-13 | 0 | 654 | 45 | 205 | 130 | 23081 |
+| 90d | 2026-09-13 | 7 | 1591 | 50 | 664 | 205 | 52621 |
+| last180d | 2026-06-15 | 20 | 2937 | 50 | 1526 | 261 | 70933 |
+| 360d | 2025-12-17 | 63 | 5009 | 50 | 2727 | 277 | 74940 |
+| last720d | 2024-12-22 | 63 | 5009 | 50 | 2727 | 277 | 60396 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for openhuman lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:31:22Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:21Z._
