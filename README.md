@@ -38,22 +38,22 @@ Total: **1,265,584** lines of code across **6793** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,247 · **Forks**: 4,249 · **Open issues**: 3,004 · **Contributors**: 188
+- **Stars**: 43,264 · **Forks**: 4,250 · **Open issues**: 3,005 · **Contributors**: 188
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 5012 · **Open PRs**: 49 · **Closed issues**: 2728 · **Open issues**: 276 · **Commits**: 60398
+- **Releases**: 63 · **Merged PRs**: 5012 · **Open PRs**: 49 · **Closed issues**: 2728 · **Open issues**: 277 · **Commits**: 60398
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 77 | 25 | 0 | 10 | 94 |
-| last60d | 2026-10-21 | 0 | 464 | 40 | 44 | 93 | 4880 |
-| 90d | 2026-09-21 | 7 | 1510 | 49 | 592 | 193 | 44639 |
-| last180d | 2026-06-23 | 18 | 2782 | 49 | 1407 | 258 | 70588 |
-| 360d | 2025-12-25 | 63 | 5011 | 49 | 2728 | 276 | 75135 |
-| last720d | 2024-12-30 | 63 | 5011 | 49 | 2728 | 276 | 60398 |
+| 30d | 2026-11-21 | 0 | 77 | 23 | 0 | 10 | 94 |
+| last60d | 2026-10-22 | 0 | 402 | 39 | 41 | 90 | 4880 |
+| 90d | 2026-09-22 | 7 | 1476 | 49 | 572 | 192 | 44639 |
+| last180d | 2026-06-24 | 17 | 2746 | 49 | 1382 | 259 | 70588 |
+| 360d | 2025-12-26 | 63 | 5011 | 49 | 2728 | 277 | 75135 |
+| last720d | 2024-12-31 | 63 | 5011 | 49 | 2728 | 277 | 60398 |
 
 ## Release assets
 
@@ -81,6 +81,10 @@ Total: **1,265,584** lines of code across **6793** files in the top 5 languages.
 | [OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz](https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz) | 99.4 MiB | `native/darwin/x64` |
 | [OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz.sig](https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz.sig) | 444 B | `native/darwin/x64` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/openhuman). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for openhuman lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `openhuman` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +94,4 @@ Install metadata for openhuman lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:55:43Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:10:51Z._
