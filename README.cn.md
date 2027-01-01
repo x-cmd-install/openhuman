@@ -38,7 +38,7 @@ x install openhuman
 
 ## 流行度
 
-- **Star**: 43,396 · **Fork**: 4,249 · **开放 issue**: 3,006 · **贡献者**: 188
+- **Star**: 43,403 · **Fork**: 4,252 · **开放 issue**: 3,006 · **贡献者**: 188
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install openhuman
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 65 | 18 | 0 | 9 | 92 |
-| last60d | 2026-11-01 | 0 | 229 | 37 | 9 | 70 | 3240 |
-| 90d | 2026-10-02 | 2 | 1138 | 51 | 493 | 169 | 37334 |
-| last180d | 2026-07-04 | 15 | 2534 | 51 | 1219 | 248 | 70346 |
-| 360d | 2026-01-05 | 63 | 5011 | 51 | 2728 | 278 | 75135 |
-| last720d | 2025-01-10 | 63 | 5011 | 51 | 2728 | 278 | 60398 |
+| 30d | 2026-12-02 | 0 | 64 | 18 | 0 | 9 | 92 |
+| last60d | 2026-11-02 | 0 | 225 | 37 | 9 | 68 | 3240 |
+| 90d | 2026-10-03 | 2 | 1111 | 51 | 479 | 167 | 37334 |
+| last180d | 2026-07-05 | 15 | 2493 | 51 | 1215 | 248 | 70346 |
+| 360d | 2026-01-06 | 63 | 5011 | 51 | 2728 | 278 | 75135 |
+| last720d | 2025-01-11 | 63 | 5011 | 51 | 2728 | 278 | 60398 |
 
 ## Release 资产
 
@@ -81,10 +81,6 @@ x install openhuman
 | [OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz](https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz) | 99.4 MiB | `native/darwin/x64` |
 | [OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz.sig](https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x86_64-apple-darwin.app.tar.gz.sig) | 444 B | `native/darwin/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/openhuman) 上共有 **2** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 openhuman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `openhuman` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -94,4 +90,4 @@ openhuman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:13:24Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:38:46Z._
